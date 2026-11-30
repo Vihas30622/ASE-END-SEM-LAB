@@ -14,4 +14,4 @@ python -m pytest
 
 ## Features
 
-- Features will be listed here.
+- Greeting: `greet(name)` returns a personalized greeting.
