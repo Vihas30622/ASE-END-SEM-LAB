@@ -14,4 +14,4 @@ python -m pytest
 
 ## Features
 
-- Features will be listed here.
+- Calculator: supports addition, subtraction, multiplication, and division.
