@@ -15,3 +15,4 @@ python -m pytest
 ## Features
 
 - Calculator: supports addition, subtraction, multiplication, and division.
+- Greeting: `greet(name)` returns a personalized greeting.
